@@ -6,18 +6,6 @@
  <a href="https://discord.com/users/741760887970332756" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
   <a href = "mailto:plswork1104@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   
-</div> 
-
-## Minhas estatisticas
-
-
-<div align="center">
-
-[![](https://github-readme-stats.vercel.app/api?username=pls-dev1104&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pls-dev1104&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
-
-</div>
-
 ### Tecnologias & Ferramentas
 
 ---
