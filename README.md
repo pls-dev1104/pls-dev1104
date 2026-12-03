@@ -8,7 +8,6 @@
   
 ### Tecnologias & Ferramentas
 
----
 
 <div align="center">
 
